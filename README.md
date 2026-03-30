@@ -53,7 +53,7 @@ Desarrollador en formación con experiencia en análisis, diseño e implementaci
 
 ---
 
-### 🏋️ LogoAres - Sistema Gimnasio
+### 🏋️Sistema Gimnasio
 <img src="imagen/LogoAres.png" width="100" align="right" />
 
 **Sistema web para la gestión administrativa** que busca innovar y digitalizar el entorno del gimnasio.
