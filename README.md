@@ -83,7 +83,7 @@ Desarrollador en formación con experiencia en análisis, diseño e implementaci
 ---
 
 ## 🏛️ Otros Proyectos
-* **lympusCenter:** Sistema Web de Ventas de Computadoras (HTML, CSS, JavaScript, MySQL).
+* **OlympusCenter:** Sistema Web de Ventas de Computadoras (HTML, CSS, JavaScript, MySQL).
 * **SistemaEstudiantil:** Sistema de Escritorio para Biblioteca (Gestión de préstamos y reportes).
 
 ## 🎓 Educación
@@ -102,4 +102,4 @@ Desarrollador en formación con experiencia en análisis, diseño e implementaci
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/51924215942)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:toribiobarronjose@gmail.com)
 
-📍 Lima, Perú
+📍 -Lima, Perú-
