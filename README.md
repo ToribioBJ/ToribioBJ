@@ -83,8 +83,8 @@ Desarrollador en formación con experiencia en análisis, diseño e implementaci
 ---
 
 ## 🏛️ Otros Proyectos
-* **LogoOlympusCenter:** Sistema Web de Ventas de Computadoras (HTML, CSS, JavaScript, MySQL).
-* **LogoSistemaEstudiantil:** Sistema de Escritorio para Biblioteca (Gestión de préstamos y reportes).
+* **lympusCenter:** Sistema Web de Ventas de Computadoras (HTML, CSS, JavaScript, MySQL).
+* **SistemaEstudiantil:** Sistema de Escritorio para Biblioteca (Gestión de préstamos y reportes).
 
 ## 🎓 Educación
 * **Universidad Tecnológica del Perú (UTP)**
